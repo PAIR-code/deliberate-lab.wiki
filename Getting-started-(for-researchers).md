@@ -1,0 +1,1 @@
+> TODO: Explain platform concepts (experiments, cohorts, participants)
