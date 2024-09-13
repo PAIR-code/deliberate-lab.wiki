@@ -1,1 +1,93 @@
-> TODO: Add instructions for cloning, locally running
+> ⚠️ This documentation is in progress and corresponds to the
+`deliberation-lab-refactor` branch, *not* `main`.
+
+To start running Deliberate Lab locally,
+[follow GitHub documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
+to clone the repository.
+
+## Repository structure
+
+The Deliberate Lab repository contains the following subdirectories:
+
+- Firebase backend
+  - `firestore`: [Firebase security rules](https://firebase.google.com/docs/rules/rules-language) for the Firebase backend
+  - `functions`: [Cloud functions](https://firebase.google.com/docs/functions) for the Firebase backend
+- Lit/MobX frontend
+  - `frontend`: Frontend web app written in Lit and MobX
+- Helpers
+  - `utils`: Package (`@deliberation-lab/utils`) with types (e.g., `Experiment`) that are shared across the frontend and backend
+  - `emulator_test_config`: Firebase backend emulators if running the platform locally (without Firebase connection)
+
+## Building, running, and developing locally
+
+In order to run the platform locally (using the Firebase emulators
+instead of a Firebase project for the backend):
+
+### 1. Build utils (needed for backend and frontend)
+
+```
+cd utils  # If navigating from top level
+npm install  # Run this command only once
+
+npm run build:watch  # Build and listen to changes
+```
+
+The shared utilities are built using [`tsup`](https://tsup.egoist.dev) to
+produce both esm and cjs (for the cloud functions) code.
+
+**Troubleshooting:** To manually export the utils package, use `npm pack`
+to generate `deliberation-lab-utils-1.0.0.tgz`. Then, copy this into
+the directory that requires the utils (e.g., `frontend` or `functions`).
+
+### 2. Build functions (needed for backend)
+
+```
+cd functions  # If navigating from top level
+npm install  # Run this command only once
+
+npm run build:watch  # Build and listen to changes
+```
+
+### 3. Start Firebase emulators (used as backend)
+
+If you haven't already, copy examples to create local configuration files:
+```
+# Defines the Firebase project ID
+# (can leave example placeholders in while running emulators)
+cp .firebaserc.example .firebaserc
+
+# Defines the Firebase project web API key
+# (can leave example placeholders in while running emulators)
+cp frontend/firebase_config.example.ts frontend/firebase_config.ts
+```
+
+Next, make sure you have [Firebase CLI](https://firebase.google.com/docs/cli/) set up:
+```
+npm install -g firebase-tools
+firebase login
+```
+
+Finally, to run the emulators:
+```
+# Start the emulators and load the `emulator_test_config` settings
+firebase emulators:start --import ./emulator_test_config
+```
+
+Then, access the emulator suite (e.g., auth, Firestore) at
+http://localhost:4000.
+
+### 4. Start frontend web app
+
+```
+cd frontend  # If navigating from top level
+npm install  # Only run once
+
+# If you didn't already create a firebase_config.ts when setting up
+# the emulator, do so now:
+#
+# cp firebase_config.example.ts firebase_config.ts
+
+npm run start
+```
+
+Then, view the app at http://localhost:4201.
