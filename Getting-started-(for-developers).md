@@ -73,6 +73,11 @@ Finally, to run the emulators:
 firebase emulators:start --import ./emulator_test_config
 ```
 
+> Note: The emulator test config sets up two profiles (experimenter@
+and not-experimenter@) for login *and* adds the experimenter@ profile to
+the Firestore "allowlist" collection (which enables that profile to
+create, view, etc. experiments).
+
 Then, access the emulator suite (e.g., auth, Firestore) at
 http://localhost:4000.
 
