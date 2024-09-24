@@ -1,6 +1,3 @@
-> ⚠️ This documentation is in progress and corresponds to the
-`deliberation-lab-refactor` branch, *not* `main`.
-
 🕊️ **Deliberate Lab** is a platform for running online research experiments
 on human + LLM group dynamics.
 
