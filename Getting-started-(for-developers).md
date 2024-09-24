@@ -1,6 +1,3 @@
-> ⚠️ This documentation is in progress and corresponds to the
-`deliberation-lab-refactor` branch, *not* `main`.
-
 To start running Deliberate Lab locally,
 [follow GitHub documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
 to clone the repository.
