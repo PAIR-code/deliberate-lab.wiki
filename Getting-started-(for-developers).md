@@ -96,3 +96,6 @@ npm run start
 ```
 
 Then, view the app at http://localhost:4201.
+
+For documentation on navigating the frontend platform as a researcher,
+see the **🦉 Researchers** tutorial in the sidebar.
