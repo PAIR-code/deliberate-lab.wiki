@@ -3,9 +3,9 @@ To edit an experiment, click on its card in the home page gallery.
 ![Manage experiment page](./images/edit-experiments-landing.png)
 
 In the top right corner, fork or edit the current experiment. General
-experiment configurations (e.g., metadata, permissions) can be edited
-at any time, but stages can only be adjusted if no cohorts currently exist
-in the experiment.
+experiment configurations (e.g., metadata, permissions, delete experiment)
+can be edited at any time, but stages can only be adjusted if no cohorts
+currently exist in the experiment.
 
 ## Add, edit, and delete cohorts
 
