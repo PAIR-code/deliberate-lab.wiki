@@ -16,3 +16,8 @@ from the home page gallery.
 who have allowlist access to the platform **and** specific access to the
 experimernt. *Public* experiment name is shown to participants (if left
 empty, participant will just see "Experiment" as the title).
+
+## Add game or stages
+
+Use the "Add stage" button to add either a pre-configured game
+or individual stages.
