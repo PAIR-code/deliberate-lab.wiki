@@ -24,6 +24,13 @@ firebase deploy --only firestore:rules
 See [Firebase documentation](https://firebase.google.com/docs/functions/get-started?gen=2nd#deploy-functions-to-a-production-environment)
 for additional information.
 
+### Allowlist setup
+
+After initializing your Firebase's Firestore, create an `allowlist`
+collection at the top level. For each user allowed researcher access
+(e.g., can create and manage experiments) to your deployment, create
+a document under `allowlist` with their email address as the document ID.
+
 ## Frontend deployment
 
 To locally run the frontend with the deployed Firebase backend,
