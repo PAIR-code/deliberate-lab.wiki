@@ -33,6 +33,14 @@ a document under `allowlist` with their email address as the document ID.
 
 ## Frontend deployment
 
+If you haven't already, follow
+[Firebase instructions](https://firebase.google.com/docs/web/setup#register-app)
+to register your web app (under Project settings in the Firebase console).
+This will generate a custom Firebase config
+(including `apiKey`, `authDomain`, `projectId`, etc. fields).
+Copy/paste this config into `frontend/firebase_config.ts` (which should be
+forked from `frontend/firebase_config.example.ts`).
+
 To locally run the frontend with the deployed Firebase backend,
 navigate to the `frontend` directory and run `npm run start:prod`.
 
