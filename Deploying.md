@@ -41,10 +41,14 @@ This will generate a custom Firebase config
 Copy/paste this config into `frontend/firebase_config.ts` (which should be
 forked from `frontend/firebase_config.example.ts`).
 
-To locally run the frontend with the deployed Firebase backend,
+If you'd like to include Google Analytics, replace the placeholder
+analytics ID in `index.html` (fork from `index.example.html` and see TODOs)
+with your Google Analytics ID.
+
+Tip: To locally run the frontend with the deployed Firebase backend,
 navigate to the `frontend` directory and run `npm run start:prod`.
 
-To build the frontend in the `frontend/dist` directory:
+Finally, to build the frontend in the `frontend/dist` directory:
 
 ```
 npm run build:prod
