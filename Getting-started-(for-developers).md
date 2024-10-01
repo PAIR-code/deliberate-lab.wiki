@@ -1,6 +1,15 @@
 To start running Deliberate Lab locally,
-[follow GitHub documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
-to clone the repository.
+[clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
+the [PAIR-code/deliberate-lab](https://github.com/PAIR-code/deliberate-lab)
+repository:
+
+```
+# Using HTTPS:
+https://github.com/PAIR-code/deliberate-lab.git
+
+# Using SSH key:
+git@github.com:PAIR-code/deliberate-lab.git
+```
 
 ## Repository structure
 
