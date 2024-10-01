@@ -1,3 +1,6 @@
+> Interested in contributing to Deliberate Lab? Check out easy-to-start
+[open issues](https://github.com/PAIR-code/deliberate-lab/issues?q=is%3Aissue+is%3Aopen+label%3A%22starter+bug%22)
+
 To start running Deliberate Lab locally,
 [clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
 the [PAIR-code/deliberate-lab](https://github.com/PAIR-code/deliberate-lab)
