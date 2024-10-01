@@ -14,8 +14,14 @@ from the home page gallery.
 
 **Name**: *Private* experiment name is required and only shown to researchers
 who have allowlist access to the platform **and** specific access to the
-experimernt. *Public* experiment name is shown to participants (if left
+experiment. *Public* experiment name is shown to participants (if left
 empty, participant will just see "Experiment" as the title).
+
+**Permissions**: If *private*, only the creator will be able to edit and
+view the experiment. If *public*, the creator alone will be able to edit
+the experiment metadata and stage configurations, but all researchers
+with allowlist access to the platform will be able to view the experiment
+and manage cohorts and participants.
 
 ## Add game or stages
 
