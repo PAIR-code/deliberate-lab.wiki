@@ -28,6 +28,8 @@ and manage cohorts and participants.
 Use the "Add stage" button to add individual stages
 or load a template (pre-configured set of stages).
 
+![Add stage dialog](./images/create-experiments-add-stage-dialog.png)
+
 ## Advanced features
 
 - [Moderating a conversation and adding LLMs](https://github.com/PAIR-code/deliberate-lab/wiki/Moderating-a-conversation-(LLMs-and-humans))
