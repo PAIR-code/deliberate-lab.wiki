@@ -23,7 +23,12 @@ the experiment metadata and stage configurations, but all researchers
 with allowlist access to the platform will be able to view the experiment
 and manage cohorts and participants.
 
-## Add game or stages
+## Add stages
 
-Use the "Add stage" button to add either a pre-configured game
-or individual stages.
+Use the "Add stage" button to add individual stages
+or load a template (pre-configured set of stages).
+
+## Advanced features
+
+- [Moderating a conversation and adding LLMs](https://github.com/PAIR-code/deliberate-lab/wiki/Moderating-a-conversation-(LLMs-and-humans))
+- [Supporting online experiments (attention checks, Prolific)](https://github.com/PAIR-code/deliberate-lab/wiki/Supporting-and-distributing-online-experiments-(attention-checks,-Prolific))
