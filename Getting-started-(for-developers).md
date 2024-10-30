@@ -110,5 +110,22 @@ npm run start
 
 Then, view the app at http://localhost:4201.
 
+#### Getting and using your Google Analytics ID
+
+In order for the app to run, you may need to use a Google Analytics ID. 
+
+* If you already own one, you can find it by following [these instructions](https://support.google.com/analytics/answer/9539598?hl=en). 
+
+* If you don't, you need to register one [here](https://analytics.google.com/analytics/web/#/a334209184p464501091/admin/account/create?utm_source=gahc&utm_medium=dlinks). Instructions can be found [here](https://support.google.com/analytics/answer/9304153#stream). At the end of the registration process ("Data Collection"), you will be asked to specify a platform. Select "Web" and (since this is a local project) input **localhost.local** as the URL.
+
+* After obtaining the Analytics ID (the ID starting with "*G-*") follow the instructions above. Keep in mind that when including it in JavaScript code, it needs to be a string (e.g. `gtag('config', 'G-xxxxx')`), while in URLs it must remain without quotes (e.g. `gaScript.src=https://www.googletagmanager.com/gtag/js?id=G-xxxxxxxx`)
+
+#### Setting up Firebase configurations
+
+If you encounter an error when signing up as a dummy account, it's likely that you need to set up your firebase config file. While not necessary for getting the app to run, you may need it to get full functionality.
+
+Refer to [this manual](https://firebase.google.com/docs/projects/api-keys#test-vs-prod-keys) for creating and using a Firebase API key. Once, the key is created, there should be a generated configuration object in your Firebase project's settings page under the "General" tab.
+
+
 For documentation on navigating the frontend platform as a researcher,
 see the **🦉 Researchers** tutorial in the sidebar.
