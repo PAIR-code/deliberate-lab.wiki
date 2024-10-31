@@ -122,9 +122,9 @@ In order for the app to run, you may need to use a Google Analytics ID.
 
 #### Setting up Firebase configurations
 
-If you encounter an error when signing up as a dummy account, it's likely that you need to set up your firebase config file. While not necessary for getting the app to run, you may need it to get full functionality.
+If you encounter an error when signing up as a dummy account, it's likely that you haven't set up your firebase config file. While not necessary for originally getting the app to run, you may need it to get full functionality.
 
-Refer to [this manual](https://firebase.google.com/docs/projects/api-keys#test-vs-prod-keys) for creating and using a Firebase API key. Once, the key is created, there should be a generated configuration object in your Firebase project's settings page under the "General" tab.
+Refer to [this manual](https://firebase.google.com/docs/projects/api-keys#test-vs-prod-keys) for creating and using a Firebase API key. Once, the key is created, there should be a generated JSON configuration object in your Firebase project's settings page under the "General" tab. Then copy paste the contents of the JSON object to `frontend/firebase_config.ts`.
 
 
 For documentation on navigating the frontend platform as a researcher,
