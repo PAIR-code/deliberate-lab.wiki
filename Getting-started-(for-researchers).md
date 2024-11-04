@@ -1,8 +1,11 @@
 Welcome to Deliberate Lab! To get started, you should have a website
-link to the platform.
+link to the platform. If you're using the Google-hosted platform, the link is [here](https://deliberate-lab.appspot.com/). 
+
+> 🎥 [Here](https://www.youtube.com/playlist?list=PLpC76pxkGLrBb5R7NViRloBzUkn8UQbr0) are some video tutorials to get started.
 
 > If you're setting up your own deployment of the platform,
 see the 🦫 Developers tutorial in the sidebar.
+
 
 ## Overview
 
