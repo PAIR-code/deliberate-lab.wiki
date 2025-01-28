@@ -114,9 +114,9 @@ Then, view the app at http://localhost:4201.
 
 In order for the app to run, you may need to use a Google Analytics ID. 
 
-* If you already own one, you can find it by following [these instructions](https://support.google.com/analytics/answer/9539598?hl=en). 
+* If you already own one, you can [find it via these instructions](https://support.google.com/analytics/answer/9539598?hl=en). 
 
-* If you don't, [you can register one here](https://analytics.google.com/analytics/web/#/a334209184p464501091/admin/account/create?utm_source=gahc&utm_medium=dlinks) ([see instructions](https://support.google.com/analytics/answer/9304153#stream)). At the end of the registration process ("Data Collection"), you will be asked to specify a platform. Select "Web" and (since this is a local project) input **localhost.local** as the URL.
+* If you don't, you can [register one here](https://analytics.google.com/analytics/web/#/a334209184p464501091/admin/account/create?utm_source=gahc&utm_medium=dlinks) ([see instructions](https://support.google.com/analytics/answer/9304153#stream)). At the end of the registration process ("Data Collection"), you will be asked to specify a platform. Select "Web" and (since this is a local project) input **localhost.local** as the URL.
 
 * After obtaining the Analytics ID (the ID starting with "*G-*") follow the instructions above. Keep in mind that when including it in JavaScript code, it needs to be a string (e.g. `gtag('config', 'G-xxxxx')`), while in URLs it must remain without quotes (e.g. `gaScript.src=https://www.googletagmanager.com/gtag/js?id=G-xxxxxxxx`)
 
@@ -124,7 +124,7 @@ In order for the app to run, you may need to use a Google Analytics ID.
 
 If you encounter an error when signing up as a dummy account, it's likely that you haven't set up your firebase config file. While not necessary for originally getting the app to run, you may need it to get full functionality.
 
-[Use this manual for creating and using a Firebase API key.](https://firebase.google.com/docs/projects/api-keys#test-vs-prod-keys). Once the key is created, there should be a generated JSON configuration object in your Firebase project's settings page under the "General" tab. Then copy paste the contents of the JSON object to `frontend/firebase_config.ts`.
+[Use this manual for creating and using a Firebase API key](https://firebase.google.com/docs/projects/api-keys#test-vs-prod-keys). Once the key is created, there should be a generated JSON configuration object in your Firebase project's settings page under the "General" tab. Then copy paste the contents of the JSON object to `frontend/firebase_config.ts`.
 
 
 For documentation on navigating the frontend platform as a researcher,
