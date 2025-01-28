@@ -44,7 +44,7 @@ npm run build:watch  # Build and listen to changes
 The shared utilities are built using [`tsup`](https://tsup.egoist.dev) to
 produce both esm and cjs (for the cloud functions) code.
 
-**Troubleshooting:** To manually export the utils package, use `npm pack`
+> **Troubleshooting:** To manually export the utils package, use `npm pack`
 to generate `deliberation-lab-utils-1.0.0.tgz`. Then, copy this into
 the directory that requires the utils (e.g., `frontend` or `functions`).
 
