@@ -110,8 +110,8 @@ npm run start
 
 Then, view the app at http://localhost:4201.
 
-### Troubleshooting tips
-#### Getting and using your Google Analytics ID
+## Troubleshooting tips
+### Getting and using your Google Analytics ID
 
 In order for the app to run, you may need to use a Google Analytics ID. 
 
@@ -121,7 +121,7 @@ In order for the app to run, you may need to use a Google Analytics ID.
 
 * After obtaining the Analytics ID (the ID starting with "*G-*") follow the instructions above. Keep in mind that when including it in JavaScript code, it needs to be a string (e.g. `gtag('config', 'G-xxxxx')`), while in URLs it must remain without quotes (e.g. `gaScript.src=https://www.googletagmanager.com/gtag/js?id=G-xxxxxxxx`)
 
-#### Setting up Firebase configurations
+### Setting up Firebase configurations
 
 If you encounter an error when signing up as a dummy account, it's likely that you haven't set up your firebase config file. While not necessary for originally getting the app to run, you may need it to get full functionality.
 
