@@ -110,6 +110,7 @@ npm run start
 
 Then, view the app at http://localhost:4201.
 
+### Troubleshooting tips
 #### Getting and using your Google Analytics ID
 
 In order for the app to run, you may need to use a Google Analytics ID. 
