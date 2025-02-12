@@ -123,6 +123,15 @@ Then, view the app at http://localhost:4201.
 
 * After obtaining the Analytics ID (the ID starting with "*G-*") follow the instructions above. Keep in mind that when including it in JavaScript code, it needs to be a string (e.g. `gtag('config', 'G-xxxxx')`), while in URLs it must remain without quotes (e.g. `gaScript.src=https://www.googletagmanager.com/gtag/js?id=G-xxxxxxxx`)
 
+## Formatting
+We now have a pre-commit hook that automatically runs Prettier (see configuration at `./.prettierrc.json`) and ESLint (see configuration at `./eslint.config.mjs`). This is set up with `lint-staged` under the root directory's `./package.json`.
+
+You can also run Prettier and/or ESLint from the command line, e.g.:
+
+```
+npx prettier --write --list-different "**/*.ts" # runs on all TypeScript files
+npx eslint "**/*.ts" # runs on all TypeScript files
+```
 
 For documentation on navigating the frontend platform as a researcher,
 see the **🦉 Researchers** tutorial in the sidebar.
