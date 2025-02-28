@@ -1,3 +1,5 @@
+> This wiki is moving to pair-code.github.io/deliberate-lab!
+
 > [!NOTE]
 > Deliberate Lab is currently allowlist-only. If you're interested in using the Google-hosted platform, please [fill out this form](https://forms.gle/CSdPkDHpZ3e9TH3v9). Alternatively, you can fork this code and host your own instance.
 
